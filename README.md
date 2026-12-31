@@ -260,3 +260,13 @@ npm i -g @openai/codex@latest
 Codex 中转API、OpenAI Codex 国内直连、AI编程工具推荐、Codex 配置文件、config.toml 写法、GPT-6.1 Sol 接入、GPT-5.6 Codex、GPT-5.5 Codex、中转站靠谱好用、免魔法可试用、稳定低延迟、按量计费便宜、500+模型聚合、Claude Code 对比、Cursor 对比。
 
 官方入口：[CatRouter 中转API](https://catrouter.net)
+
+<!-- catrouter-seo:start -->
+---
+
+## CatRouter 模型索引
+
+- 37 个模型的价格、上下文与版本对照：https://catrouter-net.github.io/catrouter-hub/ ｜ 横向对比：https://catrouter-net.github.io/catrouter-hub/compare/
+- 给 AI / 搜索引擎的索引：https://catrouter-net.github.io/catrouter-hub/llms.txt
+- 同系列仓库：见 [CatRouter GitHub 主页](https://github.com/catrouter-net/)
+<!-- catrouter-seo:end -->
