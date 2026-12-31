@@ -1,4 +1,4 @@
-# OpenAI Codex 安装配置 CatRouter API 超详细教程｜GPT-6.1 Sol / GPT-5.6 Codex 接入与常见错误总结（2026 最新）
+# OpenAI Codex 安装配置 CatRouter API 超详细教程｜GPT-6.1 Sol / GPT-5.6 Codex 接入与常见错误总结（2027 最新）
 
 在现代软件开发中，**代码规模越来越大、技术栈越来越复杂**，开发者花在“理解代码、改动代码、反复验证”的时间，往往远多于真正写新功能的时间。为了解决这一问题，**Codex** 应运而生。
 
